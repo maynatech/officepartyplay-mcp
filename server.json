@@ -1,0 +1,14 @@
+{
+ "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+ "description": "Free team party games (EN/ES, up to 10) and pulse checks (up to 25) from any AI agent.",
+ "name": "com.officepartyplay/games",
+ "remotes": [
+  {
+   "type": "streamable-http",
+   "url": "https://officepartyplay.com/mcp"
+  }
+ ],
+ "title": "OfficePartyPlay \u2014 Team Party Games & Live Polls",
+ "version": "1.0.0",
+ "websiteUrl": "https://officepartyplay.com/mcp"
+}
